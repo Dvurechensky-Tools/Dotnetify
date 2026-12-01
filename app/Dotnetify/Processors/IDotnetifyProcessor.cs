@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 30 ноября 2026 09:17:22
- * Version: 1.0.228
+ * Last Updated: 01 декабря 2026 13:19:40
+ * Version: 1.0.229
  */
 
 namespace Dotnetify.Processors
