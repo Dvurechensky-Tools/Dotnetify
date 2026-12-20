@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 19 декабря 2026 06:52:58
- * Version: 1.0.246
+ * Last Updated: 20 декабря 2026 10:16:12
+ * Version: 1.0.247
  */
 
 using Microsoft.CodeAnalysis.CSharp.Syntax;
