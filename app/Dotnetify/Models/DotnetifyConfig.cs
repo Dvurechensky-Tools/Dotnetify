@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 23 декабря 2026 06:52:59
- * Version: 1.0.250
+ * Last Updated: 24 декабря 2026 06:52:58
+ * Version: 1.0.251
  */
 
 using Dotnetify.Processors;
